@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NLayerArchitecture.Repositories", "NLayerArchitecture.Repositories\NLayerArchitecture.Repositories.csproj", "{C2A4155C-8A2C-4A4E-A792-0875DD27363F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NLayerArchitecture.Services", "NLayerArchitecture.Services\NLayerArchitecture.Services.csproj", "{F5C0713C-539A-442D-AF27-8D8A0C267C61}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NLayerArchitecture.API", "NLayerArchitecture.API\NLayerArchitecture.API.csproj", "{8B20C1CE-5C90-4131-AE71-971D28C328D3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C2A4155C-8A2C-4A4E-A792-0875DD27363F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2A4155C-8A2C-4A4E-A792-0875DD27363F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2A4155C-8A2C-4A4E-A792-0875DD27363F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2A4155C-8A2C-4A4E-A792-0875DD27363F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F5C0713C-539A-442D-AF27-8D8A0C267C61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F5C0713C-539A-442D-AF27-8D8A0C267C61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F5C0713C-539A-442D-AF27-8D8A0C267C61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F5C0713C-539A-442D-AF27-8D8A0C267C61}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8B20C1CE-5C90-4131-AE71-971D28C328D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B20C1CE-5C90-4131-AE71-971D28C328D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B20C1CE-5C90-4131-AE71-971D28C328D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B20C1CE-5C90-4131-AE71-971D28C328D3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
